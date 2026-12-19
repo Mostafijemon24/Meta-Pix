@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="Meta Pix — your images, perfectly optimized" width="100%">
+  <img src=".github/assets/banner.jpg" alt="Meta Pix — your images, perfectly optimized" width="100%">
 </p>
 
 <div align="center">
